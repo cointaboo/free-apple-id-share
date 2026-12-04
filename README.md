@@ -1,8 +1,8 @@
 # 免费 Apple ID 共享账号 · 每日更新（美区 / 日区 / 港区）
 
-[更新](https://img.shields.io/badge/更新-2026--12--03%2020%3A25-fbbf24) [可用](https://img.shields.io/badge/可用_0_个-0_个共-f59e0b) [地区](https://img.shields.io/badge/-0ea5e9)
+[更新](https://img.shields.io/badge/更新-2026--12--04%2008%3A25-fbbf24) [可用](https://img.shields.io/badge/可用_0_个-0_个共-f59e0b) [地区](https://img.shields.io/badge/-0ea5e9)
 
-> 🍎 **2026-12-03 20:25 更新 · 当前 0 个可用**（美区 / 日区 / 港区）。
+> 🍎 **2026-12-04 08:25 更新 · 当前 0 个可用**（美区 / 日区 / 港区）。
 > 账号密码的完整内容在来源页点一下就能复制：**[chuhao.shop · 免费共享 Apple ID](https://chuhao.shop/share)**
 > 本仓库只保留打码版做备用入口，不公开明文 —— 公开明文会被爬虫批量登录，几小时内全部锁死。
 
